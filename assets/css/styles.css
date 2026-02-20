@@ -1,0 +1,68 @@
+/* styles.css */
+:root {
+--deep-mocha: #483d3fff;
+--blue-bell: #058ed9ff;
+--eggshell: #f4ebd9ff;
+--grey-olive: #a39a92ff;
+--ash-brown: #77685dff;
+}
+
+/* Body Font Selections */
+.tinos-regular {
+  font-family: "Tinos", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.tinos-bold {
+  font-family: "Tinos", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+h2, h3, .tinos-regular-italic {
+  font-family: "Tinos", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.tinos-bold-italic {
+  font-family: "Tinos", serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+
+
+.col-8, .col-4 {
+	padding-top: 25px;
+}
+
+body {
+	padding-top: 25px;
+	background-color: var(--eggshell);
+	font-family: "Tinos", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1.1em;
+}
+
+h1, .manufacturing-consent-regular {
+	color: var(--deep-mocha);
+  font-family: "Manufacturing Consent", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  border-top: 2px solid var(--deep-mocha);
+  border-bottom: 2px double var(--deep-mocha);
+  font-size: 4rem;
+}
+
+.dateline {
+	font-size: 1.5rem;
+	font-style: italic;
+	margin-bottom: 30px;
+}
+
+.right-column {
+	border-bottom: 2px double var(--deep-mocha);
+}
